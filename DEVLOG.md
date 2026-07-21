@@ -5,3 +5,4 @@
 - 2026-07-14: Read up on a small issue I hit earlier and noted the likely fix path.
 - 2026-07-15: Checked the build steps locally; everything behaved as expected.
 - 2026-07-17: Quick skim of the recent work to make sure the notes are still accurate.
+- 2026-07-21: Jotted down two follow-up questions about the current structure.
