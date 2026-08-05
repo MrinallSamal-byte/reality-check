@@ -10,3 +10,4 @@
 - 2026-07-31: Short review of the project's structure; nothing looked out of place.
 - 2026-08-01: Short tidy-up of my personal notes for this repo.
 - 2026-08-03: Reviewed my todo list for this project and trimmed it down to the essentials.
+- 2026-08-05: Double-checked a few assumptions in the docs and left a note to verify them.
