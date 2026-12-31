@@ -13,3 +13,4 @@
 - 2026-08-05: Double-checked a few assumptions in the docs and left a note to verify them.
 - 2026-08-10: Jotted down one edge case worth checking when there is time.
 - 2026-10-17: Thought about simplifying a helper or two; nothing urgent, just noted it down.
+- 2026-12-31: checked a few edge cases that were on the list for later.
